@@ -1,0 +1,57 @@
+                  ## Apollo Hospitals- Appointment No-Show and Patient Engagement Analysis ##
+
+
+Background 
+Apollo Hospitals operates across 15 cities in India through a mix of in-clinic consultations, 
+video consults, and home visits. Patients book through the Apollo App, website, call centre, 
+walk-in, and partner apps. A significant share of booked appointments result in no-shows, 
+which hurts doctor utilisation, revenue, and patient health outcomes. As a Data Analyst at Apollo, 
+you are tasked with performing Exploratory Data Analysis in Python to surface actionable insights 
+across booking behaviour, no-show patterns, patient engagement, and financial performance. 
+
+
+Business Overview 
+1. How is appointment volume trending across months and quarters from 2022 to 2024? 
+2. What is the split of outcomes across completed, no-show, cancelled, and scheduled appointments? 
+3. Which booking channels drive the highest volume, and how does the channel mix look? 
+ 
+
+No-Show Analysis 
+1. Which specialties and cities have the highest and lowest no-show rates? 
+2. How does booking lead time affect the probability of a no-show? 
+3. Do evening slots, weekends, and longer-lead bookings see higher dropout? 
+4. Which appointment types and booking channels carry the most no-show risk? 
+ 
+
+Reminder and Engagement Effectiveness 
+1. How much does reminder type reduce no-show rates compared to no-reminder patients? 
+2. Does prior no-show history predict future no-show behaviour? 
+3. Do Apollo members and repeat patients show better attendance than non-members and first-time patients? 
+ 
+
+Patient and Demographic Segmentation 
+1. How do age group, gender, and chronic condition status influence no-show likelihood? 
+2. Which visit reasons are most common, and are some associated with higher dropout? 
+3. What does the patient age distribution look like within specialties like Paediatrics, Gynaecology, and Psychiatry? 
+ 
+
+Financial Performance 
+1. How much revenue is being lost to no-shows? 
+2. How does average revenue vary across specialties and appointment types? 
+3. Which cities generate the most revenue, and what is the payment mode mix? 
+4. How does insurance coverage affect what patients pay out of pocket? 
+ 
+Doctor Utilisation and Service Quality 
+1. Which specialties have the highest and lowest doctor utilisation rates? 
+2. How long are patients waiting, and does it vary by specialty or time of day? 
+3. Is there a relationship between consultation duration and patient satisfaction? 
+4. How does doctor experience relate to the fee charged (join with doctors dim)? 
+ 
+
+Important Notes 
+Quality metric columns like wait time, satisfaction, consultation duration, and utilisation are null for
+all non-Completed rows. Always filter on Completed status before analysing these. Revenue columns are zero 
+for non-Completed rows, so scope all revenue analysis to Completed only. For no-show rate, always divide 
+no-show count by the total of Completed plus No-Show plus Cancelled rows, excluding Scheduled. 
+The value None in chronic condition, membership type, insurance provider, and cancellation reason 
+means the field does not apply and is not a missing value. 
